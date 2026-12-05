@@ -20,6 +20,7 @@ h1 {
     font-weight: normal;
     color: #070303;
     margin-bottom: 20px;
+    padding: 0 15px;
 }
 
 table {
@@ -40,7 +41,7 @@ table {
 
 th,
 td {
-    border: 1px solid hsla(250, 5%, 47%, 0.116);
+    border: 1px solid rgb(116 114 126 / 12%);
     padding: 20px 10px;
     text-align: center;
     vertical-align: top;
@@ -63,7 +64,7 @@ td span {
     background-color: #8a82a31a;
     color: #745ec6;
     padding: 3px 8px;
-    border-radius: 999px;
+    border-radius: 50%;
 }
 
 td div {
