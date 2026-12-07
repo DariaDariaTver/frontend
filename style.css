@@ -72,3 +72,45 @@ td div {
     font-weight: bold;
     margin-top: 8px;
 }
+
+@media (max-width: 768px) {
+
+    thead {
+        display: none;
+    }
+
+    table,
+    tbody,
+    tr,
+    td {
+        display: block;
+        width: 100%;
+    }
+
+    tr {
+        margin-bottom: 20px;
+        border: 2px solid #6449c7;
+        border-radius: 12px;
+        padding: 10px;
+        background-color: white;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    td {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border: none;
+        border-bottom: 1px dashed #745ec6;
+        height: auto;
+        padding: 12px 5px;
+    }
+
+    td:last-child {
+        border-bottom: none;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+}
