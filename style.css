@@ -5,112 +5,107 @@
 }
 
 body {
+    font-family: 'Georgia', serif;
+    background-color: #f4f7f6;
+    padding: 40px 20px;
     display: flex;
     flex-direction: column;
-    justify-content: center;
     align-items: center;
-    min-height: 100vh;
-    font-family: 'Georgia', sans-serif;
-    background-color: rgba(207, 204, 212, 0.295);
-    padding: 40px;
+}
+
+.schedule-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 2px;
+    max-width: 1000px;
+    width: 100%;
+    margin: 20px auto;
+    background-color: #e2e8f0;
+    border: 2px solid #6449c7;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(100, 100, 199, 0.8);
+}
+
+.day-header {
+    background-color: #f8fafc;
+    padding: 15px;
+    text-align: center;
+    font-weight: bold;
+    color: #400875;
+}
+
+.day-card {
+    background-color: #ffffff;
+    height: 100px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.date {
+    background-color: #8a82a31a;
+    font-weight: bold;
+    color: #745ec6;
+    padding: 2px 8px;
+    border-radius: 999px;
+    margin-bottom: 17px;
+}
+
+.shift {
+    font-weight: bold;
+    font-size: 16px;
+    color: #333;
+
+}
+
+.day-card-empty {
+    background-color: transparent;
+    border: none;
 }
 
 h1 {
     text-align: center;
     font-weight: normal;
-    color: #070303;
-    margin-bottom: 20px;
-    padding: 0 15px;
+    color: #230051;
+    margin-bottom: 11px;
 }
 
-table {
-    width: 100%;
-    margin: 20px auto;
-    table-layout: fixed;
-    max-width: 1000px;
-    background-color: #d0dfffb2;
-    box-shadow: 0 0 0 2px rgba(145, 152, 193, 0.35),
-        0 0 18px 4px rgba(158, 169, 229, 0.55),
-        0 0 50px 14px rgba(127, 145, 249, 0.22),
-        0 0 110px 40px rgba(127, 145, 249, 0.08);
-    border-radius: 14px;
-    overflow: hidden;
-    border: 2px solid #6449c7;
-    border-spacing: 0;
-}
-
-th,
-td {
-    border: 1px solid rgb(116 114 126 / 12%);
-    padding: 20px 10px;
-    text-align: center;
-    vertical-align: top;
-    height: 100px;
-}
-
-th {
-    background-color: #5c58691a;
-    font-weight: bold;
-    font-size: 21px;
-    height: 60px;
-}
-
-td span {
-    font-weight: bold;
-    font-size: 1.25em;
-    display: inline-block;
-    min-width: 1.4em;
-    margin-bottom: 6px;
-    background-color: #8a82a31a;
-    color: #745ec6;
-    padding: 3px 8px;
-    border-radius: 50%;
-}
-
-td div {
-    white-space: nowrap;
-    font-weight: bold;
-    margin-top: 8px;
-}
 
 @media (max-width: 768px) {
-
-    thead {
+    .day-header {
         display: none;
     }
 
-    table,
-    tbody,
-    tr,
-    td {
-        display: block;
-        width: 100%;
+    .schedule-grid {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        background-color: transparent;
+        box-shadow: none;
+        border: none;
+        padding: 10px;
     }
 
-    tr {
-        margin-bottom: 20px;
+    .day-card {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        height: auto;
+        padding: 15px 20px;
         border: 2px solid #6449c7;
         border-radius: 12px;
-        padding: 10px;
-        background-color: white;
         box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
     }
 
-    td {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        border: none;
-        border-bottom: 1px dashed #745ec6;
-        height: auto;
-        padding: 12px 5px;
-    }
-
-    td:last-child {
-        border-bottom: none;
+    .date {
+        margin-bottom: 0;
     }
 
     h1 {
-        font-size: 24px;
+        margin-bottom: -10px
     }
 }
