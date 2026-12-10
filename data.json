@@ -1,0 +1,157 @@
+[
+    {
+        "day": 1,
+        "weekday": "Вт",
+        "shift": "11:00-21:00"
+    },
+    {
+        "day": 2,
+        "weekday": "Ср",
+        "shift": "11:00-21:00"
+    },
+    {
+        "day": 3,
+        "weekday": "Чт",
+        "shift": "11:00-21:00"
+    },
+    {
+        "day": 4,
+        "weekday": "Пт",
+        "shift": ""
+    },
+    {
+        "day": 5,
+        "weekday": "Сб",
+        "shift": ""
+    },
+    {
+        "day": 6,
+        "weekday": "Вс",
+        "shift": "11:00-21:00"
+    },
+    {
+        "day": 7,
+        "weekday": "Пн",
+        "shift": "11:00-21:00"
+    },
+    {
+        "day": 8,
+        "weekday": "Вт",
+        "shift": "11:00-21:00"
+    },
+    {
+        "day": 9,
+        "weekday": "Ср",
+        "shift": ""
+    },
+    {
+        "day": 10,
+        "weekday": "Чт",
+        "shift": ""
+    },
+    {
+        "day": 11,
+        "weekday": "Пт",
+        "shift": "11:00-21:00"
+    },
+    {
+        "day": 12,
+        "weekday": "Сб",
+        "shift": "11:00-21:00"
+    },
+    {
+        "day": 13,
+        "weekday": "Вс",
+        "shift": "11:00-21:00"
+    },
+    {
+        "day": 14,
+        "weekday": "Пн",
+        "shift": ""
+    },
+    {
+        "day": 15,
+        "weekday": "Вт",
+        "shift": ""
+    },
+    {
+        "day": 16,
+        "weekday": "Ср",
+        "shift": "11:00-21:00"
+    },
+    {
+        "day": 17,
+        "weekday": "Чт",
+        "shift": "11:00-21:00"
+    },
+    {
+        "day": 18,
+        "weekday": "Пт",
+        "shift": "11:00-21:00"
+    },
+    {
+        "day": 19,
+        "weekday": "Сб",
+        "shift": ""
+    },
+    {
+        "day": 20,
+        "weekday": "Вс",
+        "shift": ""
+    },
+    {
+        "day": 21,
+        "weekday": "Пн",
+        "shift": "11:00-21:00"
+    },
+    {
+        "day": 22,
+        "weekday": "Вт",
+        "shift": "11:00-21:00"
+    },
+    {
+        "day": 23,
+        "weekday": "Ср",
+        "shift": "11:00-21:00"
+    },
+    {
+        "day": 24,
+        "weekday": "Чт",
+        "shift": ""
+    },
+    {
+        "day": 25,
+        "weekday": "Пт",
+        "shift": ""
+    },
+    {
+        "day": 26,
+        "weekday": "Сб",
+        "shift": "11:00-21:00"
+    },
+    {
+        "day": 27,
+        "weekday": "Вс",
+        "shift": "11:00-21:00"
+    },
+    {
+        "day": 28,
+        "weekday": "Пн",
+        "shift": "11:00-21:00"
+    },
+    {
+        "day": 29,
+        "weekday": "Вт",
+        "shift": ""
+    },
+    {
+        "day": 30,
+        "weekday": "Ср",
+        "shift": ""
+    },
+    {
+        "day": 31,
+        "weekday": "Чт",
+        "shift": "11:00-17:00"
+    }
+]
