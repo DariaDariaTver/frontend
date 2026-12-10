@@ -16,7 +16,7 @@ body {
 .schedule-grid {
     display: grid;
     grid-template-columns: repeat(7, 1fr);
-    gap: 2px;
+    gap: 1px;
     max-width: 1000px;
     width: 100%;
     margin: 20px auto;
@@ -43,6 +43,7 @@ body {
     flex-direction: column;
     align-items: center;
     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    gap: 20px;
 }
 
 .date {
@@ -71,6 +72,10 @@ h1 {
     font-weight: normal;
     color: #230051;
     margin-bottom: 11px;
+}
+
+small {
+    display: none;
 }
 
 
@@ -107,5 +112,9 @@ h1 {
 
     h1 {
         margin-bottom: -10px
+    }
+
+    small {
+        display: inline;
     }
 }
