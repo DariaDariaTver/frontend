@@ -1,6 +1,5 @@
 document.addEventListener("DOMContentLoaded", async () => {
     const grid = document.querySelector(".schedule-grid");
-    const btnRefresh = document.querySelector(".refresh-btn");
     let allData = {};
     let months = [];
     let currentMonth = 0;
@@ -20,6 +19,18 @@ document.addEventListener("DOMContentLoaded", async () => {
     function render() {
         const monthName = months[currentMonth];
         const data = allData[monthName];
+        const today = new Date();
+        const todayDay = today.getDate();
+        const todayMonth = today.getMonth();
+        const monthNames = ["Январь", "Февраль", "Март", "Апрель", "Май",
+            "Июнь", "Июль", "Август", "Сентябрь", "Октябрь", "Ноябрь", "Декабрь"
+        ];
+        const currentMonthName = monthNames[todayMonth];
+        if (!data) {
+            console.error("Нет данных месяца:", monthName);
+            grid.innerHTML = "<p>Нет данных</p>";
+            return;
+        }
         document.querySelector("h1").textContent = `График на ${monthName.toLowerCase()}`;
         grid.innerHTML = "";
         const weekdays = ["Пн", "Вт", "Ср", "Чт", "Пт", "Сб", "Вс"];
@@ -35,8 +46,14 @@ document.addEventListener("DOMContentLoaded", async () => {
             if (item.shift === "") {
                 card.classList.add("day-off");
             }
-            if (index === 0 && item.weekday === "Вт") {
-                card.style.gridColumnStart = 2;
+            if (item.day === todayDay && monthName === currentMonthName) {
+                card.classList.add("today");
+            }
+            if (index === 0) {
+                const dayIndex = weekdays.indexOf(item.weekday);
+                if (dayIndex > 0) {
+                    card.style.gridColumnStart = dayIndex + 1;
+                }
             }
             card.innerHTML = `
                 <div class="date-wrapper">
@@ -48,11 +65,8 @@ document.addEventListener("DOMContentLoaded", async () => {
         });
     }
     loadData();
-    btnRefresh.addEventListener("click", () => {
-        loadData();
-    });
 
-    document.querySelector(".pred-btn").addEventListener("click", () => {
+    document.querySelector(".prev-btn").addEventListener("click", () => {
         currentMonth = (currentMonth - 1 + months.length) % months.length;
         render();
     });
