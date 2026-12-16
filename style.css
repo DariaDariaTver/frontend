@@ -134,6 +134,16 @@ small {
     border-radius: 50%;
 }
 
+
+
+@media(hover:hover) {
+
+    .refresh-btn:active,
+    .nav-btn:active {
+        transform: scale(0.9);
+    }
+}
+
 @media (max-width: 768px) {
     .day-header {
         display: none;
@@ -183,10 +193,6 @@ small {
     border-radius: 50%;
     padding: 4px 7px;
     font-family: 'Georgia';
-    transition: background-color 0.2s ease, color 0.2s ease;
-    -webkit-tap-highlight-color: transparent;
-    user-select: none;
-    touch-action: manipulation;
 }
 
 .header-row {
@@ -230,4 +236,13 @@ small {
     font-size: 22px;
     border: 1px solid #6449c7;
     border-radius: 50%;
+}
+
+@media (hover:none) {
+
+    .refresh-btn:active,
+    .nav-btn:active {
+        background-color: #b8a9f0;
+        transform: none;
+    }
 }

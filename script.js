@@ -1,6 +1,5 @@
 document.addEventListener("DOMContentLoaded", async () => {
     const grid = document.querySelector(".schedule-grid");
-    console.log("работает");
     const btnRefresh = document.querySelector(".refresh-btn");
     let allData = {};
     let months = [];
@@ -56,10 +55,10 @@ document.addEventListener("DOMContentLoaded", async () => {
     document.querySelector(".pred-btn").addEventListener("click", () => {
         currentMonth = (currentMonth - 1 + months.length) % months.length;
         render();
-        document.querySelector(".next-btn").addEventListener("click", () => {
-            currentMonth = (currentMonth + 1 + months.length) % months.length;
-            render();
+    });
+    document.querySelector(".next-btn").addEventListener("click", () => {
+        currentMonth = (currentMonth + 1) % months.length;
+        render();
 
-        });
     });
 });
