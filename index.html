@@ -4,22 +4,19 @@
 <head>
     <meta charset="UTF-8">
     <title>График на декабрь</title>
-    <button class="month-btn refresh-btn" type="button">Обновить</button>
     <link rel="stylesheet" href="style.css">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
 
 <body>
-    <h1>График на декабрь</h1>
-    <div class="schedule-grid">
-        <div class="day-header">Пн</div>
-        <div class="day-header">Вт</div>
-        <div class="day-header">Ср</div>
-        <div class="day-header">Чт</div>
-        <div class="day-header">Пт</div>
-        <div class="day-header">Сб</div>
-        <div class="day-header">Вс</div>
+    <div class="header-row">
+        <h1>График на декабрь</h1>
+        <button class="refresh-btn" type="button" title="Обновить">⟳</button>
     </div>
+    <div class="month-nav"><button class="nav-btn pred-btn" type="button">←</button>
+        <button class="nav-btn next-btn" type="button">→</button>
+    </div>
+    <div class="schedule-grid"></div>
     <script src="script.js"></script>
 </body>
 

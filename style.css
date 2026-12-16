@@ -71,13 +71,68 @@ h1 {
     text-align: center;
     font-weight: normal;
     color: #230051;
-    margin-bottom: 11px;
+    margin-bottom: 1px;
 }
 
 small {
     display: none;
 }
 
+.refresh-btn {
+    display: flex;
+    justify-content: space-between;
+    background-color: #cec1fe29;
+    color: #400875;
+    font-size: 14px;
+    border: 1px solid #6449c7;
+    border-radius: 14px;
+    padding: 3px 13px;
+    font-family: 'Georgia';
+    transition: background-color 0.2s;
+    transform: 0.1s;
+    font-weight: bold;
+}
+
+.header-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+    max-width: 1000px;
+    margin-bottom: 0px;
+}
+
+.day-card.day-off {
+    background-color: #e2e8f0;
+}
+
+.month-nav {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 10px;
+    align-items: center;
+    width: 100%;
+    padding: 0 20px;
+    margin-top: -10px;
+    box-sizing: border-box;
+    max-width: 1000px;
+}
+
+.nav-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 25px;
+    padding: 0;
+    background-color: #cec1fe29;
+    color: #400875;
+    font-size: 22px;
+    border: 1px solid #6449c7;
+    border-radius: 50%;
+}
 
 @media (max-width: 768px) {
     .day-header {
@@ -117,4 +172,62 @@ small {
     small {
         display: inline;
     }
+}
+
+.refresh-btn {
+    display: inline-block;
+    background-color: #cec1fe29;
+    color: #400875;
+    font-size: 22px;
+    border: 1px solid #6449c7;
+    border-radius: 50%;
+    padding: 4px 7px;
+    font-family: 'Georgia';
+    transition: background-color 0.2s ease, color 0.2s ease;
+    -webkit-tap-highlight-color: transparent;
+    user-select: none;
+    touch-action: manipulation;
+}
+
+.header-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    width: 100%;
+    max-width: 1000px;
+    margin-bottom: 10px;
+}
+
+.day-off {
+    background-color: rgba(138, 130, 163, 0.1);
+    color: #8a82a3;
+}
+
+.day-off.shift {
+    color: #b0b0b0;
+    font-style: italic;
+}
+
+.month-nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 10px;
+    margin-top: 15px;
+    margin-bottom: 0px;
+    box-sizing: border-box;
+}
+
+.nav-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 20px;
+    padding: 0;
+    background-color: #cec1fe29;
+    color: #400875;
+    font-size: 22px;
+    border: 1px solid #6449c7;
+    border-radius: 50%;
 }
