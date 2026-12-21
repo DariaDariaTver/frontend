@@ -13,6 +13,33 @@ body {
     align-items: center;
 }
 
+.header-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    max-width: 1000px;
+    margin-bottom: 15px;
+}
+
+h1 {
+    text-align: center;
+    font-weight: normal;
+    color: #230051;
+    margin-bottom: 1px;
+}
+
+.nav-btn {
+    width: 44px;
+    height: 44px;
+    background: linear-gradient(135deg, #f5f0ff, #e0d4ff);
+    color: #400875;
+    border: 1px solid #6449c7;
+    border-radius: 50%;
+    box-shadow: 0 2px 6px rgba(100, 73, 199, 0.2);
+}
+
 .schedule-grid {
     display: grid;
     grid-template-columns: repeat(7, 1fr);
@@ -52,7 +79,6 @@ body {
     color: #745ec6;
     padding: 2px 8px;
     border-radius: 999px;
-    margin-bottom: 17px;
 }
 
 .shift {
@@ -67,25 +93,8 @@ body {
     border: none;
 }
 
-h1 {
-    text-align: center;
-    font-weight: normal;
-    color: #230051;
-    margin-bottom: 1px;
-}
-
 small {
     display: none;
-}
-
-.header-row {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 10px;
-    width: 100%;
-    max-width: 1000px;
-    margin-bottom: 15px;
 }
 
 .day-card.day-off {
@@ -105,29 +114,11 @@ small {
     max-width: 1000px;
 }
 
-.nav-btn {
-    width: 44px;
-    height: 44px;
-    background-color: linear-gradient(135deg, #f5f0ff, #e0d4ff);
-    color: #400875;
-    border: 1px solid #6449c7;
-    border-radius: 50%;
-    box-shadow: 0 2px 6px rgba(100, 73, 199, 0.2);
-}
-
 .nav-btn:hover {
     box-shadow: 0 4px 10px rgba(100, 73, 199, 0.3);
     transform: translateY(-1px);
 }
 
-
-@media(hover:hover) {
-
-    .refresh-btn:active,
-    .nav-btn:active {
-        transform: scale(0.9);
-    }
-}
 
 @media (max-width: 768px) {
     .day-header {
@@ -145,7 +136,6 @@ small {
     }
 
     .day-card {
-        display: flex;
         flex-direction: row;
         justify-content: space-between;
         align-items: center;
@@ -198,30 +188,6 @@ small {
     margin-bottom: 0px;
     box-sizing: border-box;
 }
-
-.nav-btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 40px;
-    height: 20px;
-    padding: 0;
-    background-color: #cec1fe29;
-    color: #400875;
-    font-size: 22px;
-    border: 1px solid #6449c7;
-    border-radius: 50%;
-}
-
-@media (hover:none) {
-
-    .refresh-btn:active,
-    .nav-btn:active {
-        background-color: #b8a9f0;
-        transform: none;
-    }
-}
-
 
 .day-card.today {
     background: linear-gradient(135deg, #a587e960 0%, #ffffff 100%);
