@@ -1,5 +1,9 @@
 document.addEventListener("DOMContentLoaded", async () => {
     const grid = document.querySelector(".schedule-grid");
+    const monthNames = ["Январь", "Февраль", "Март", "Апрель", "Май",
+        "Июнь", "Июль", "Август", "Сентябрь", "Октябрь", "Ноябрь", "Декабрь"];
+    const weekdays = ["Пн", "Вт", "Ср", "Чт", "Пт", "Сб", "Вс"];
+    const h1 = document.querySelector("h1");
     let allData = {};
     let months = [];
     let currentMonth = 0;
@@ -21,19 +25,16 @@ document.addEventListener("DOMContentLoaded", async () => {
         const data = allData[monthName];
         const today = new Date();
         const todayDay = today.getDate();
-        const todayMonth = today.getMonth();
-        const monthNames = ["Январь", "Февраль", "Март", "Апрель", "Май",
-            "Июнь", "Июль", "Август", "Сентябрь", "Октябрь", "Ноябрь", "Декабрь"
-        ];
-        const currentMonthName = monthNames[todayMonth];
-        if (!data) {
-            console.error("Нет данных месяца:", monthName);
-            grid.innerHTML = "<p>Нет данных</p>";
+        const currentMonthName = monthNames[today.getMonth()];
+        if (!monthName || !data) {
+            console.error("Месяц не найден", monthName);
+            grid.innerHTML = "<p>Месяц не найден</p>";
             return;
         }
-        document.querySelector("h1").textContent = `График на ${monthName.toLowerCase()}`;
+        const titleText = `График на ${monthName.toLowerCase()}`;
+        document.title = titleText;
+        h1.textContent = titleText;
         grid.innerHTML = "";
-        const weekdays = ["Пн", "Вт", "Ср", "Чт", "Пт", "Сб", "Вс"];
         weekdays.forEach(day => {
             const header = document.createElement("div");
             header.className = "day-header";
