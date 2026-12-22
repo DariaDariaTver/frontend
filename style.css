@@ -13,16 +13,6 @@ body {
     align-items: center;
 }
 
-.header-row {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 10px;
-    width: 100%;
-    max-width: 1000px;
-    margin-bottom: 15px;
-}
-
 h1 {
     text-align: center;
     font-weight: normal;
@@ -89,7 +79,7 @@ h1 {
 }
 
 .day-card-empty {
-    background-color: transparent;
+    background-color: #e2e8f0;
     border: none;
 }
 
@@ -99,19 +89,6 @@ small {
 
 .day-card.day-off {
     background-color: #e2e8f0;
-}
-
-.month-nav {
-    display: flex;
-    justify-content: space-between;
-    gap: 10px;
-    margin-bottom: 5px;
-    align-items: center;
-    width: 100%;
-    padding: 0 20px;
-    margin-top: 0px;
-    box-sizing: border-box;
-    max-width: 1000px;
 }
 
 .nav-btn:hover {
@@ -173,20 +150,6 @@ small {
 .day-off {
     background-color: rgba(138, 130, 163, 0.1);
     color: #8a82a3;
-}
-
-.day-off.shift {
-    color: #b0b0b0;
-    font-style: italic;
-}
-
-.month-nav {
-    display: flex;
-    justify-content: space-between;
-    padding: 0 10px;
-    margin-top: 15px;
-    margin-bottom: 0px;
-    box-sizing: border-box;
 }
 
 .day-card.today {
